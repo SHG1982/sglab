@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About SG Lab AI</title>
+<meta name="description" content="SG Lab AI was founded in 2025 by Stanley Gutowski, a builder since sixteen with nineteen years in financial services.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#ecebf2);--mute:light-dark(#5b5d69,#a4a6b6);--rule:light-dark(#e3e4ea,#272a3c);--soft:light-dark(#f5f6f9,#13152a);--acc:light-dark(#1d2bd8,#8f9aff);--blue:#1d2bd8}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Spectral,Georgia,"Times New Roman",serif;font-weight:500;line-height:1.05;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,3.6vw,44px)}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin-inline:auto}
+.band{padding-block:clamp(40px,6vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.lead{color:var(--mute);font-size:17px;max-width:62ch}
+.kicker{color:var(--acc);font-weight:500;font-size:15px;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:500;text-decoration:none;border:1px solid var(--rule)}
+.btn.pri{background:var(--blue);border-color:var(--blue);color:#fff}
+a:focus-visible,.btn:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:18px;border-bottom:1px solid var(--rule)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Spectral,Georgia,serif;font-size:22px}
+.mark{width:32px;height:32px;border-radius:7px;background:var(--blue);color:#fff;display:grid;place-items:center;font:600 13px/1 Inter,sans-serif;letter-spacing:.02em}
+.nav nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav nav a{text-decoration:none;color:var(--mute);padding:10px 12px;border-radius:8px;font-size:15px}
+.nav nav a:hover,.nav nav a[aria-current]{color:var(--ink);background:var(--soft)}
+@media(max-width:480px){.nav nav{margin-left:-8px;gap:0}.nav nav a{padding:10px 8px;font-size:14px}}
+</style>
+<header class="band nav">
+  <a class="logo" href="index.html" aria-label="SG Lab AI home"><span class="mark">SG</span>SG Lab AI</a>
+  <nav aria-label="Main">
+    <a href="index.html#portfolio">Portfolio</a>
+    <a href="index.html#capabilities">Capabilities</a>
+    <a href="about.html" aria-current="page">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,80px);align-items:center}
+.hero h1{font-size:clamp(38px,5vw,56px);margin-bottom:22px}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;border-top:1px solid var(--rule);padding-top:24px;margin-top:36px}
+.figs b{display:block;font:500 clamp(30px,3.4vw,44px)/1.05 Spectral,Georgia,serif;color:var(--acc);margin-bottom:6px}
+.figs span{font-size:14px;color:var(--mute);display:block;line-height:1.45}
+.portrait{margin:0;max-width:460px;justify-self:end;width:100%}
+.photo{position:relative;margin:0 18px 18px 0}
+.photo::before{content:"";position:absolute;inset:18px -18px -18px 18px;background:var(--blue);border-radius:16px}
+.photo img{position:relative;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:16px;box-shadow:0 30px 60px -30px rgba(20,17,15,.45)}
+.portrait figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:30px;border-top:1px solid var(--rule);padding-top:14px}
+.portrait .name{font:500 clamp(24px,2.4vw,30px)/1.1 Spectral,Georgia,serif}
+.portrait .role{font-size:15px;color:var(--mute)}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.portrait{justify-self:start}}
+@media(max-width:560px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="top">
+  <div class="wrap hero">
+    <div>
+      <p class="kicker">About the lab</p>
+      <h1>A builder since sixteen, with nineteen years in finance.</h1>
+      <p class="lead">SG Lab AI was founded in 2025 by Stanley Gutowski to bring together two things he has done for most of his life: building for the web, and running the kind of precise, high-stakes systems that financial services demands. The result is an independent lab that tests, implements and operates AI, with a portfolio of its own products to show for it.</p>
+      <div class="figs">
+        <div><b>16</b><span>age he built his first website</span></div>
+        <div><b>19</b><span>years in financial services</span></div>
+        <div><b>10+</b><span>products launched</span></div>
+        <div><b>2025</b><span>SG Lab AI founded</span></div>
+      </div>
+    </div>
+    <figure class="portrait">
+      <div class="photo"><img src="stan-gutowski.webp" width="960" height="1200" alt="Portrait of Stanley Gutowski, founder of SG Lab AI" fetchpriority="high"></div>
+      <figcaption><span class="name">Stanley Gutowski</span><span class="role">Founder, SG Lab AI · Est. 2025</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<style>
+.path{background:var(--soft)}
+.sec-head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px 72px;align-items:end;margin-bottom:clamp(36px,5vw,64px)}
+.steps{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--rule)}
+.steps li{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:12px 72px;border-top:1px solid var(--rule);padding-block:30px}
+.when{font:500 clamp(22px,2.2vw,28px)/1.15 Spectral,Georgia,serif;color:var(--acc)}
+.steps h3{font-size:clamp(24px,2.4vw,30px);margin-bottom:10px}
+.steps p{color:var(--mute);max-width:68ch}
+.steps li.now .when{color:var(--ink)}
+@media(max-width:860px){.sec-head,.steps li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band path" id="story">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="kicker">The founder’s path</p>
+        <h2>Every chapter led to the lab.</h2>
+      </div>
+      <p class="lead">Stan’s career has run on two tracks at once: a lifelong habit of building on the web, and a long run in financial services where accuracy is everything. SG Lab AI is where they meet.</p>
+    </div>
+    <ol class="steps">
+      <li>
+        <div class="when">Age 16</div>
+        <div><h3>First websites</h3><p>Stan taught himself to build for the web as a teenager and never stopped. Designing, coding and launching sites became a lifelong craft, and the starting point for everything the lab does today.</p></div>
+      </li>
+      <li>
+        <div class="when">Early venture</div>
+        <div><h3>Founded a web hosting company</h3><p>Not content with building sites, he started a web hosting company of his own, keeping websites online and learning first-hand the servers, domains and infrastructure that sit underneath every page on the internet. It was his first taste of running a business end to end.</p></div>
+      </li>
+      <li>
+        <div class="when">Nineteen years</div>
+        <div><h3>A career in financial services</h3><p>Alongside his work on the web, Stan built a long career across institutional fund services and wealth management. He has onboarded large volumes of mutual funds and ETFs onto a fund-accounting platform, and gone on to lead performance reporting and reconciliation for a large portfolio of client assets, work where every number has to tie out.</p></div>
+      </li>
+      <li>
+        <div class="when">Enterprise AI</div>
+        <div><h3>Bringing AI into a regulated business</h3><p>As a member of an enterprise AI integration team, Stan builds Microsoft 365 Copilot workflows that take manual work out of the day, and helped build a new account acceptance form on Microsoft Power Platform. It gave him a practical view of what it takes for AI to earn its place in real processes.</p></div>
+      </li>
+      <li class="now">
+        <div class="when">2025</div>
+        <div><h3>Founded SG Lab AI</h3><p>Stan launched SG Lab AI as an independent lab to test, implement and operate AI. It has since shipped more than ten products under their own brands, including Uberly.ai, Chatway and Token Price Index, with Stan hands-on in every one from first prototype to launch.</p></div>
+      </li>
+      <li>
+        <div class="when">2026</div>
+        <div><h3>AI Agility certificate</h3><p>He completed the AI Agility program at Marquette University Business, run with humanskills.ai, adding formal grounding to years of hands-on AI work.</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.cols div{border-top:2px solid var(--ink);padding-top:22px}
+.cols h3{font-size:clamp(24px,2.4vw,30px);margin-bottom:12px}
+.cols p{color:var(--mute)}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="brings">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="kicker">What he brings</p>
+        <h2>Finance-grade rigor, a builder’s speed.</h2>
+      </div>
+      <p class="lead">The combination is rare: someone who can ship a product over a weekend and also knows why the numbers behind it must be right.</p>
+    </div>
+    <div class="cols">
+      <div><h3>Precision</h3><p>Nearly two decades of reconciliation and performance reporting taught him that results have to be measured, explained and accurate. The lab holds its AI products to the same standard.</p></div>
+      <div><h3>Shipping</h3><p>From his first sites to a hosting company to a portfolio of AI products, Stan learns by building. Ideas at the lab become working software quickly, then improve in front of real users.</p></div>
+      <div><h3>Adoption</h3><p>He has put AI to work inside everyday business workflows, not just demos, and has mentored interns and junior staff throughout his career. That experience shapes how the lab brings AI into websites, software and processes.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.creds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 56px;border-top:1px solid var(--rule);padding-top:28px}
+.creds b{display:block;font:500 clamp(22px,2.2vw,28px)/1.2 Spectral,Georgia,serif;margin-bottom:6px}
+.creds span{color:var(--mute)}
+@media(max-width:700px){.creds{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <p class="kicker">Education and credentials</p>
+    <div class="creds">
+      <div><b>AI Agility certificate</b><span>Marquette University Business, with humanskills.ai, 2026</span></div>
+      <div><b>BA, Economics</b><span>Michigan State University</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--blue);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px 72px;align-items:end}
+.contact p{color:#d9ddff;font-size:17px;margin-top:16px;max-width:52ch}
+.mail{font:500 clamp(24px,2.6vw,32px)/1.2 Spectral,Georgia,serif;color:#fff;text-decoration-thickness:1px;text-underline-offset:6px;overflow-wrap:anywhere}
+.contact small{display:block;margin-top:10px;font-size:13px;color:#c3c9ff}
+.contact a:focus-visible{outline-color:#fff}
+@media(max-width:760px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Talk to Stan.</h2>
+      <p>Partnerships, acquisitions, AI implementation and product questions go straight to the founder.</p>
+    </div>
+    <div>
+      <a class="mail" href="mailto:stan@sglab.ai">stan@sglab.ai</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{display:flex;justify-content:space-between;gap:12px 32px;flex-wrap:wrap;font-size:14px;color:var(--mute);padding-block:28px}
+.foot nav{display:flex;gap:20px;flex-wrap:wrap}
+.foot a{text-decoration:none}
+.foot a:hover{color:var(--ink)}
+</style>
+<footer class="band foot">
+  <span>© 2026 SG Lab AI. Uberly.ai, Chatway and Token Price Index are products of SG Lab AI.</span>
+  <nav aria-label="Site"><a href="index.html">Home</a><a href="https://uberly.ai" rel="noopener">Uberly.ai</a><a href="https://chatway.ai" rel="noopener">Chatway</a><a href="https://tokenprices.ai" rel="noopener">Token Price Index</a></nav>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SG Lab AI</title>
+<meta name="description" content="SG Lab AI is an independent AI lab and development company. We build and operate AI products, including Uberly.ai, Chatway and Token Price Index.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#ecebf2);--mute:light-dark(#5b5d69,#a4a6b6);--rule:light-dark(#e3e4ea,#272a3c);--soft:light-dark(#f5f6f9,#13152a);--acc:light-dark(#1d2bd8,#8f9aff);--blue:#1d2bd8}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Spectral,Georgia,"Times New Roman",serif;font-weight:500;line-height:1.05;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,3.6vw,44px)}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;display:block;height:auto}
+.wrap{max-width:1240px;margin-inline:auto}
+.band{padding-block:clamp(40px,6vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.lead{color:var(--mute);font-size:17px;max-width:62ch}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:500;text-decoration:none;border:1px solid var(--rule)}
+.btn.pri{background:var(--blue);border-color:var(--blue);color:#fff}
+a:focus-visible,.btn:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:22px;border-bottom:1px solid var(--rule)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Spectral,Georgia,serif;font-size:22px}
+.mark{width:32px;height:32px;border-radius:7px;background:var(--blue);color:#fff;display:grid;place-items:center;font:600 13px/1 Inter,sans-serif;letter-spacing:.02em}
+.nav nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav nav a{text-decoration:none;color:var(--mute);padding:10px 12px;border-radius:8px;font-size:15px}
+.nav nav a:hover{color:var(--ink);background:var(--soft)}
+@media(max-width:480px){.nav nav{margin-left:-8px;gap:0}.nav nav a{padding:10px 8px;font-size:14px}}
+</style>
+<header class="band nav" style="padding-block:18px">
+  <a class="logo" href="#top" aria-label="SG Lab AI home"><span class="mark">SG</span>SG Lab AI</a>
+  <nav aria-label="Main">
+    <a href="#portfolio">Portfolio</a>
+    <a href="#capabilities">Capabilities</a>
+    <a href="#approach">Approach</a>
+    <a href="about.html">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(38px,5vw,56px);margin-bottom:22px}
+.hero .lead{margin-bottom:32px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.stage{display:grid}
+.stage>*{grid-area:1/1}
+.stage .back{margin-right:38%}
+.stage .mid{margin:6% 0 0 38%}
+.stage .front{margin:25% 12% 0}
+.win{background:#fff;border:1px solid #dfe1e8;border-radius:12px;overflow:hidden;box-shadow:0 1px 2px rgba(20,17,15,.05),0 30px 60px -30px rgba(20,17,15,.35)}
+.bar{display:flex;align-items:center;gap:6px;height:30px;padding:0 12px;background:#f4f5f8;border-bottom:1px solid #e6e7ed}
+.bar i{width:9px;height:9px;border-radius:50%;background:#d5d7df}
+.bar span{margin-left:10px;font-size:13px;color:#6b6e7b;background:#fff;border:1px solid #e3e4ea;border-radius:6px;padding:0 10px;line-height:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cap-note{margin-top:14px;font-size:13px;color:var(--mute);text-align:right}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.cap-note{text-align:left}}
+</style>
+<section class="band" id="top">
+  <div class="wrap hero">
+    <div>
+      <h1>We build and run AI products.</h1>
+      <p class="lead">SG Lab AI is an independent AI lab and development company. We test, utilize and implement AI systems and models into websites, software, processes and workflows. We design, ship and operate our own software, from multi-model chat and website chatbots to LLM cost intelligence, and hold each product for the long term.</p>
+      <div class="ctas">
+        <a class="btn pri" href="#portfolio">View the portfolio</a>
+        <a class="btn" href="#capabilities">See what we’ve built with AI</a>
+      </div>
+    </div>
+    <figure style="margin:0">
+      <div class="stage">
+        <div class="win back"><div class="bar"><i></i><i></i><i></i><span>tokenprices.ai</span></div><img src="shots/tokenprices.webp" width="1440" height="900" alt="Token Price Index home page showing the blended LLM price index chart" fetchpriority="high"></div>
+        <div class="win mid"><div class="bar"><i></i><i></i><i></i><span>chatway.ai</span></div><img src="shots/chatway.webp" width="1440" height="900" alt="Chatway home page: ChatGPT for your website, with chatbot widgets and AI recommendations" fetchpriority="high"></div>
+        <div class="win front"><div class="bar"><i></i><i></i><i></i><span>uberly.ai</span></div><img src="shots/uberly.webp" width="1440" height="900" alt="Uberly.ai chat screen with model picker for GPT, Gemini, Claude, DeepSeek, Grok and image models" fetchpriority="high"></div>
+      </div>
+      <figcaption class="cap-note">Uberly.ai, Chatway and Token Price Index, captured December 2026</figcaption>
+    </figure>
+  </div>
+</section>
+
+<style>
+.sec-head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px 72px;align-items:end;margin-bottom:clamp(36px,5vw,64px)}
+.kicker{color:var(--acc);font-weight:500;font-size:15px;margin-bottom:14px}
+.prod{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,4vw,64px);align-items:center}
+.prod.flip{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.prod.flip .shot{order:2}
+.prod h3{font-size:clamp(30px,3.4vw,40px);margin-bottom:12px}
+.prod .lead{margin-bottom:26px}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;border-top:1px solid var(--rule);padding-top:22px;margin-bottom:28px}
+.figs b{display:block;font:500 clamp(30px,3.2vw,40px)/1.05 Spectral,Georgia,serif;color:var(--acc);margin-bottom:6px}
+.figs span{font-size:14px;color:var(--mute)}
+.shot figcaption{font-size:13px;color:var(--mute);margin-top:12px}
+.feat{margin-top:clamp(32px,4vw,52px);border-top:1px solid var(--rule);padding-top:28px;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:20px 72px}
+.feat h4{margin:0;font-size:17px;font-weight:600}
+.feat ul{list-style:none;margin:0;padding:0;columns:2 300px;column-gap:48px}
+.feat li{break-inside:avoid;padding:0 0 14px 18px;position:relative;font-size:15.5px}
+.feat li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--acc)}
+.feat li strong{font-weight:600}
+.gap{height:clamp(56px,8vw,120px)}
+@media(max-width:860px){.sec-head,.prod,.prod.flip,.feat{grid-template-columns:minmax(0,1fr)}.prod.flip .shot{order:0}}
+</style>
+<section class="band" id="portfolio" style="border-top:1px solid var(--rule)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="kicker">Portfolio</p>
+        <h2>Three products from a portfolio of more than ten.</h2>
+      </div>
+      <p class="lead">Each product runs under its own brand. These three show the lab’s AI work most directly; the rest of the portfolio’s AI work is set out by discipline further down.</p>
+    </div>
+
+    <article class="prod">
+      <figure class="shot" style="margin:0">
+        <div class="win"><div class="bar"><i></i><i></i><i></i><span>uberly.ai/tools/ai-prompt-optimizer</span></div><img src="shots/uberly-prompt-optimizer.webp" width="1440" height="900" alt="Uberly AI Prompt Optimizer with framework selector, prompt input and optimized prompt panel" loading="lazy"></div>
+        <figcaption>The free AI Prompt Optimizer, one of Uberly’s acquisition tools</figcaption>
+      </figure>
+      <div>
+        <p class="kicker">Multi-model AI chat</p>
+        <h3>Uberly.ai</h3>
+        <p class="lead">Every leading AI model in one chat, paid for per answer instead of per month.</p>
+        <div class="figs">
+          <div><b>9 + image</b><span>model families in one composer</span></div>
+          <div><b>$0.001</b><span>per credit, metered by tokens</span></div>
+        </div>
+        <a class="btn pri" href="https://uberly.ai" rel="noopener">Visit uberly.ai</a>
+      </div>
+    </article>
+    <div class="feat">
+      <h4>AI inside Uberly</h4>
+      <ul>
+        <li><strong>One composer, many providers.</strong> GPT, Claude, Gemini, DeepSeek and Grok, plus GLM, Kimi, Qwen and Muse Spark, with image generation models alongside.</li>
+        <li><strong>Switch models mid-chat</strong> to compare answers from different providers on the same question.</li>
+        <li><strong>Task presets</strong> for General, Code, Write, Analyse, Tutor and Ideas that shape how the model handles a request.</li>
+        <li><strong>Reasoning depth and answer length</strong> set per message: Quick, Balanced or Deep, and Short, Medium or Long.</li>
+        <li><strong>File attachments and voice input</strong> built into the message composer.</li>
+        <li><strong>Token-metered billing.</strong> Each answer is priced by the model used and the tokens in and out, with balance and full usage history on the account page. Credits never expire.</li>
+        <li><strong>No-signup access</strong> to free built-in models, with chats kept in the browser until the user signs in.</li>
+        <li><strong>AI Prompt Optimizer</strong> that rewrites rough prompts using APE, TAG, RACE, CARE, RISE, ERA, CREATE, TRACE, ROSES or SPARK, or picks the best framework automatically.</li>
+        <li><strong>Bring-your-own provider accounts</strong> for self-hosted instances that want to add models.</li>
+      </ul>
+    </div>
+
+    <div class="gap"></div>
+
+    <article class="prod flip">
+      <figure class="shot" style="margin:0">
+        <div class="win"><div class="bar"><i></i><i></i><i></i><span>tokenprices.ai/subscriptions</span></div><img src="shots/tokenprices-subscriptions.webp" width="1440" height="900" alt="Token Price Index AI subscriptions table comparing ChatGPT and Claude plans by monthly and annual price" loading="lazy"></div>
+        <figcaption>The AI subscription tracker, checked against each provider’s published plans</figcaption>
+      </figure>
+      <div>
+        <p class="kicker">LLM cost intelligence</p>
+        <h3>Token Price Index</h3>
+        <p class="lead">A tracked index of AI API prices that turns token counts into a monthly bill.</p>
+        <div class="figs">
+          <div><b>103</b><span>models tracked across 11 providers</span></div>
+          <div><b>47</b><span>subscription plans across 15 services</span></div>
+        </div>
+        <a class="btn pri" href="https://tokenprices.ai" rel="noopener">Visit tokenprices.ai</a>
+      </div>
+    </article>
+    <div class="feat">
+      <h4>AI inside Token Price Index</h4>
+      <ul>
+        <li><strong>Per-million-token pricing</strong> for input and output on every tracked model, each with its own model page.</li>
+        <li><strong>A blended price index.</strong> Each provider is weighted 70% to its latest full model, 20% to the previous one and 10% to its five newest mini models, then providers are averaged equally at three input tokens per output token.</li>
+        <li><strong>Workload cost calculator</strong> that prices every model against a request profile and monthly volume, cheapest first.</li>
+        <li><strong>Token counter</strong> with estimates tuned per tokenizer family, typically within a few percent, and the cost of the text on each model.</li>
+        <li><strong>Subscription tracker</strong> across assistant, audio, coding, image, productivity, search and video plans, with monthly and effective annual rates.</li>
+        <li><strong>Plan cost calculator</strong> that sets what a team pays in subscriptions against what the same usage would cost per use.</li>
+        <li><strong>Side-by-side plan comparison</strong> for choosing between AI services.</li>
+      </ul>
+    </div>
+
+    <div class="gap"></div>
+
+    <article class="prod">
+      <figure class="shot" style="margin:0">
+        <div class="win"><div class="bar"><i></i><i></i><i></i><span>chatway.ai</span></div><img src="shots/chatway-multilingual.webp" width="1440" height="900" alt="Chatway answering the same opening-hours question in English, Spanish and German" loading="lazy"></div>
+        <figcaption>One chatbot answering the same question in English, Spanish and German</figcaption>
+      </figure>
+      <div>
+        <p class="kicker">AI customer support</p>
+        <h3>Chatway</h3>
+        <p class="lead">A custom ChatGPT for any website. Enter a URL and Chatway trains a support chatbot on the site’s own content.</p>
+        <div class="figs">
+          <div><b>4 steps</b><span>from a website address to a live chatbot</span></div>
+          <div><b>$0.025</b><span>per message on the Standard plan</span></div>
+        </div>
+        <a class="btn pri" href="https://chatway.ai" rel="noopener">Visit chatway.ai</a>
+      </div>
+    </article>
+    <div class="feat">
+      <h4>AI inside Chatway</h4>
+      <ul>
+        <li><strong>Automatic training from a URL.</strong> Chatway scans the website, learns its content and answers visitors from the business’s own pages.</li>
+        <li><strong>Built on OpenAI’s ChatGPT models</strong> for natural, conversational answers.</li>
+        <li><strong>Brand setup</strong> for the bot’s name, avatar, greeting and colors, so it matches the site.</li>
+        <li><strong>Test, then embed.</strong> Owners try the chatbot before adding it to their website or platform.</li>
+        <li><strong>Multilingual answers.</strong> Customers ask in their own language and get a reply in it.</li>
+        <li><strong>Conversation analytics</strong> for reviewing what customers actually ask.</li>
+        <li><strong>AI recommendations</strong> drawn from conversations, such as spotting that many visitors ask about pricing or write in Spanish, with a suggested fix for the site.</li>
+        <li><strong>Many conversations at once</strong>, so more customers get answers without more support staff.</li>
+        <li><strong>Usage-based plans</strong> with unlimited chatbots per account and a free start with no obligation.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.capsec{background:var(--soft)}
+.caps{border-bottom:1px solid var(--rule)}
+.cap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:16px 72px;border-top:1px solid var(--rule);padding-block:32px}
+.cap h3{font-size:clamp(24px,2.4vw,30px);margin-bottom:10px}
+.cap p{color:var(--mute);font-size:15.5px;max-width:34ch}
+.cap ul{list-style:none;margin:0;padding:0;columns:2 280px;column-gap:44px}
+.cap li{break-inside:avoid;padding:0 0 13px;font-size:15.5px;line-height:1.55}
+.tag{display:inline-block;font-size:13px;line-height:1;padding:4px 8px;border-radius:999px;border:1px solid var(--rule);color:var(--mute);margin-left:4px;vertical-align:1px;white-space:nowrap}
+@media(max-width:860px){.cap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band capsec" id="capabilities">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="kicker">Capabilities</p>
+        <h2>The AI we’ve built and shipped, across the portfolio.</h2>
+      </div>
+      <p class="lead">Beyond the three products above, these are the AI systems the lab has designed, integrated or built into its sites, grouped by discipline.</p>
+    </div>
+    <div class="caps">
+      <div class="cap">
+        <div><h3>Language-model products</h3><p>Chat, assistants and bots built on the major model APIs.</p></div>
+        <ul>
+          <li>Multi-provider model routing behind one chat interface, across OpenAI, Anthropic, Google, DeepSeek, xAI and open-weight model families</li>
+          <li>Task presets plus reasoning-depth and length controls layered over each provider’s API</li>
+          <li>Framework-based prompt rewriting with automatic framework selection</li>
+          <li>One-click hosted chatbots for Telegram and Discord running GPT, Claude or Gemini, with no API keys or servers for the customer</li>
+          <li>Member-area research chat for company and stock research</li>
+          <li>Retrieval-augmented answers over PDF, Word and Excel documents <span class="tag">In development</span></li>
+        </ul>
+      </div>
+      <div class="cap">
+        <div><h3>AI economics and metering</h3><p>Measuring what AI costs, per token and per plan.</p></div>
+        <ul>
+          <li>Token-level usage metering converted into prepaid credits</li>
+          <li>A model price catalog with a weighted, blended price index</li>
+          <li>Token estimation tuned to each tokenizer family</li>
+          <li>Workload and subscription cost calculators</li>
+          <li>Subscription versus pay-per-use cost comparison</li>
+        </ul>
+      </div>
+      <div class="cap">
+        <div><h3>Generative media and content</h3><p>Models that restore, compose, write and summarize.</p></div>
+        <ul>
+          <li>Photo restoration with CodeFormer, exposing its fidelity setting so faces stay true to the original, with optional DDColor colorization</li>
+          <li>Asynchronous generation jobs queued in Supabase and completed by signed Replicate webhooks</li>
+          <li>Image generation inside chat</li>
+          <li>AI-assisted custom songs built on Suno music generation</li>
+          <li>Quiz generation from PDFs, documents, web pages and pasted text</li>
+          <li>AI business-name generation</li>
+          <li>YouTube transcript extraction with AI summaries</li>
+        </ul>
+      </div>
+      <div class="cap">
+        <div><h3>Agents and automation</h3><p>An organization of agents that researches, proposes and improves.</p></div>
+        <ul>
+          <li>Department agents for marketing, ad creative, support, SEO, QA, product analysis and engineering, each with its own Slack channel and memory, proposing work for human review</li>
+          <li>A Chief of Staff agent that assigns work across the fleet and sends summaries</li>
+          <li>An Agent Builder that creates and improves other agents, with every agent learning from rejected proposals and results through weekly self-reviews</li>
+          <li>An admin console to set up agents and choose the model each one runs on</li>
+          <li>A content research and writing agent for the portfolio’s sites</li>
+          <li>An idea-research agent that assesses a new idea’s chances, checks competitors and drafts a plan</li>
+          <li>Research teams that gather data, build projections and produce recommendations</li>
+        </ul>
+      </div>
+      <div class="cap">
+        <div><h3>Forecasting and quantitative models</h3><p>Machine learning and simulation for prediction and pricing.</p></div>
+        <ul>
+          <li>Gradient-boosted (XGBoost) projection models and Monte Carlo simulation</li>
+          <li>Integer-programming optimizers (PuLP) for constrained portfolio and lineup construction</li>
+          <li>Conditional-logit ranking models with Harville probabilities and fractional-Kelly sizing</li>
+          <li>Prediction-market analytics comparing lognormal fair value, from EWMA realized volatility, with market prices</li>
+          <li>Live order-flow tracking with cumulative volume delta, rolling imbalance and a large-print tape</li>
+          <li>Polymarket analytics with prerendered trader leaderboards</li>
+        </ul>
+      </div>
+      <div class="cap">
+        <div><h3>AI-native engineering</h3><p>How the lab builds, with AI in the loop from first commit to launch.</p></div>
+        <ul>
+          <li>Products designed and coded with Claude and scaffolded with Lovable</li>
+          <li>One shared stack of Vite, React, Supabase, Vercel and Bun, so every product starts from the same foundation</li>
+          <li>Prerendered, crawlable pages for JavaScript-heavy AI apps</li>
+          <li>JSON-LD structured data and programmatic landing pages so AI tools can be found in search</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.steps div{border-top:2px solid var(--ink);padding-top:22px}
+.steps h3{font-size:clamp(24px,2.4vw,30px);margin-bottom:12px}
+.steps p{color:var(--mute)}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="approach">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="kicker">Approach</p>
+        <h2>One lab, many operating products.</h2>
+      </div>
+      <p class="lead">SG Lab AI works like a small holding company: it builds products itself, runs them on shared foundations, and keeps them.</p>
+    </div>
+    <div class="steps">
+      <div><h3>Build in-house</h3><p>Every product is designed, coded and launched by the lab, with AI in the build process from the first commit.</p></div>
+      <div><h3>Share the foundation</h3><p>Products run on a common stack, so a pattern that works in one product, such as metering, prompting or prerendering, carries to the next launch.</p></div>
+      <div><h3>Hold for the long term</h3><p>The lab owns and operates what it launches. Free tools grow through search, and a product that breaks through funds growth across the portfolio.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--blue);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px 72px;align-items:end}
+.contact p{color:#d9ddff;font-size:17px;margin-top:16px;max-width:52ch}
+.mail{font:500 clamp(24px,2.6vw,32px)/1.2 Spectral,Georgia,serif;color:#fff;text-decoration-thickness:1px;text-underline-offset:6px;overflow-wrap:anywhere}
+.contact small{display:block;margin-top:10px;font-size:13px;color:#c3c9ff}
+.contact a:focus-visible{outline-color:#fff}
+@media(max-width:760px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Talk to the lab.</h2>
+      <p>Partnerships, acquisitions and product questions go to one inbox, read by the people who build the products.</p>
+    </div>
+    <div>
+      <a class="mail" href="mailto:stan@sglab.ai">stan@sglab.ai</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{display:flex;justify-content:space-between;gap:12px 32px;flex-wrap:wrap;font-size:14px;color:var(--mute);padding-block:28px}
+.foot nav{display:flex;gap:20px;flex-wrap:wrap}
+.foot a{text-decoration:none}
+.foot a:hover{color:var(--ink)}
+</style>
+<footer class="band foot">
+  <span>© 2026 SG Lab AI. Uberly.ai, Chatway and Token Price Index are products of SG Lab AI.</span>
+  <nav aria-label="Products"><a href="about.html">About</a><a href="https://uberly.ai" rel="noopener">Uberly.ai</a><a href="https://chatway.ai" rel="noopener">Chatway</a><a href="https://tokenprices.ai" rel="noopener">Token Price Index</a><a href="#top">Back to top</a></nav>
+</footer>
+
+</body>
+</html>
